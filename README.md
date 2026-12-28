@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # Uma Análise de Dados sobre Hype e Inovação no Mercado de Wellness
 
 Uma Análise de Dados sobre Hype e Inovação no Mercado de Wellness — Data & Automation project.
